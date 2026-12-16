@@ -46,5 +46,17 @@
     We earn a commission if someone completes the offer through it. The draw is run by the advertiser, not us.
   </footer>
 </main>
+<script data-goatcounter="https://cashcraft.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    var cta = document.querySelector('a.cta');
+    if (cta && window.goatcounter && window.goatcounter.count) {
+      cta.addEventListener('click', function () {
+        window.goatcounter.count({ path: 'cta-nike-giftcard', event: true });
+      });
+    }
+  });
+</script>
 </body>
 </html>
